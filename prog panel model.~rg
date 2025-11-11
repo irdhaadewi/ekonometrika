@@ -1,0 +1,15 @@
+equation eqkor.ls ykor c x1kor x2kor
+show eqkor
+equation eqchn.ls ychn c x1chn x2chn
+show eqchn
+pool mypool ino kor chn
+mypool.ls(f) y? c x1? x2?
+show mypool
+'common effect
+mypool.ls y? c x1? x2?
+mypool.ls(f) y? c x1? x2?
+'Heterogeneous panel
+mypool.ls(f) y? c @ x1? x2?
+mypool.ls(f) y? c x1? x2?
+mypool.ls(r) y? c x1? x2?
+mypool.ls(f) y? c x1? x2?
